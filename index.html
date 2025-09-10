@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SouvikBhunia — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <a href="#" class="logo">SB<span>.</span></a>
+    <nav id="nav" class="nav">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a id="downloadCV" class="btn btn--sm" href="assets/cv.pdf" download>Download CV</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+    </nav>
+    <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+ <!-- Hero -->
+<section class="hero section" id="home">
+  <div class="container hero__content">
+    <!-- Text -->
+    <div class="hero__text">
+      <p class="kicker">Hello, I'm</p>
+      <h1 class="headline">Souvik Bhunia</h1>
+      <p class="subtitle">Software Engineer • Full-Stack Developer • Problem Solver</p>
+      <div class="actions">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn btn--ghost" href="#about">Learn More</a>
+      </div>
+    </div>
+
+    <!-- Picture -->
+    <div class="hero__image">
+      <img src="image/FB_IMG_1692283911432.jpg" alt="Your Name" />
+    </div>
+  </div>
+</section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">About</h2>
+      <p id="aboutText" class="lead">
+        I’m a passionate developer focused on building delightful, accessible web experiences.
+        I enjoy solving real‑world problems with clean code, strong UX, and a product mindset.
+      </p>
+      <ul class="about__list" id="aboutHighlights">
+        <!-- Filled dynamically -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section alt" id="education">
+    <div class="container">
+      <h2 class="section__title">My Education</h2>
+      <div class="timeline" id="eduTimeline">
+        <!-- Dynamic timeline items -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">My Projects</h2>
+        <div class="filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="web">Web</button>
+          <button class="chip" data-filter="ml">ML</button>
+          <button class="chip" data-filter="app">App</button>
+        </div>
+      </div>
+      <div class="grid" id="projectGrid">
+        <!-- Project cards injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+<!-- Achievements -->
+<section class="section alt" id="achievements">
+  <div class="container">
+    <h2 class="section__title">My Achievements</h2>
+    <ul class="achievements" id="achievementsList">
+      <!-- Dynamic items with image proof -->
+    </ul>
+  </div>
+</section>
+
+  
+<!-- Contact -->
+<section class="section" id="contact">
+  <div class="container">
+    <h2 class="section__title">Have any questions?</h2>
+    <form id="contactForm" class="contact-form" action="https://formspree.io/f/xdklebjn" method="POST">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formMessage" class="form-message"></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer__inner">
+   <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+    <div class="contact-info">
+      <a href="mailto:souvik@example.com"><i class="fa-solid fa-envelope"></i> bhuniasouvik043@gmail.com</a>
+      <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i>  +91 9064587286</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.facebook.com/souvik.bhunia.1671" class="fade-in"><i class="fab fa-facebook"></i></a>
+     <a href="https://www.instagram.com/souvik.bhunia.1671/" class="fade-in"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/souvik-bhunia-b45894272/" class="fade-in"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/souvik2002-bca" class="fade-in"><i class="fab fa-github"></i></a>
+    </div>
+    <a class="btn btn--sm" href="assets/cv.pdf" download>Download CV</a>
+    <a class="to-top" href="#home" aria-label="Back to top">↑</a>
+  </div>
+</footer>
+
+</body>
+</html>
